@@ -1,8 +1,16 @@
-## Features
+# SSH Tooling
 
-Edit the SSH config file with syntax coloring, content assist and snippets. Launch SSH with host configurations from the config file. Supports folder specific configuration files.
+Edit SSH configuration files with syntax highlighting, content assist, and
+snippets. Launch hosts directly from your configuration file. Workspace-specific
+configuration files and multi-root workspaces are supported.
 
 ![SSH Extension in Action](images/in_action.gif)
+
+## Commands
+
+- **SSH: Launch from Configuration** — choose and launch a configured host.
+- **SSH: Open User Configuration** — open your user SSH config.
+- **SSH: Open Workspace Configuration** — open the workspace SSH config.
 
 ## Release Notes
 
