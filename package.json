@@ -1,7 +1,7 @@
 {
     "name": "ssh",
     "displayName": "SSH Tooling",
-    "description": "Edit SSH config and launch host configrations",
+    "description": "Edit SSH configuration files and launch configured hosts",
     "version": "0.0.4",
     "publisher": "chrmarti",
     "repository": {
